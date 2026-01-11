@@ -1,0 +1,272 @@
+[
+  {
+    "id": "doc_001",
+    "title": "Introduction to Hatha Yoga",
+    "content": "Hatha Yoga is a foundational practice that focuses on physical postures and breathing techniques to promote balance between the body and mind. It is generally practiced at a slower pace, making it suitable for beginners. The practice emphasizes mindful movement, steady breathing, and body awareness, which can support flexibility, strength, and relaxation over time.",
+    "category": "Guidance",
+    "level": "Beginner",
+    "contraindications": ["None"],
+    "source": "Self-written summary based on public yoga education resources"
+  },
+  {
+    "id": "doc_002",
+    "title": "Benefits of Tadasana (Mountain Pose)",
+    "content": "Tadasana is a standing posture that emphasizes alignment and balance. It encourages engagement of the legs, core, and spine while standing tall and steady. Practicing this pose regularly can help develop body awareness and stability, supporting better posture in daily activities.",
+    "category": "Asana",
+    "level": "Beginner",
+    "contraindications": ["Low blood pressure", "Severe balance issues"],
+    "source": "Self-written summary based on public yoga education resources"
+  },
+  {
+    "id": "doc_003",
+    "title": "Safety in Forward Bends",
+    "content": "Forward bending poses can be beneficial when practiced with proper alignment. It is important to hinge from the hips rather than rounding the lower back. Slightly bending the knees may reduce strain on the spine and hamstrings. Movements should be slow and controlled.",
+    "category": "Safety",
+    "level": "All",
+    "contraindications": ["Back injury", "Herniated disc"],
+    "source": "Self-written summary based on public yoga education resources"
+  },
+  {
+    "id": "doc_004",
+    "title": "Understanding Ujjayi Pranayama",
+    "content": "Ujjayi Pranayama is a breathing technique characterized by gentle constriction at the back of the throat, creating a soft sound during inhalation and exhalation. It is commonly used to maintain steady breathing and focus during yoga practice, supporting breath awareness.",
+    "category": "Pranayama",
+    "level": "All",
+    "contraindications": ["None"],
+    "source": "Self-written summary based on public yoga education resources"
+  },
+  {
+    "id": "doc_005",
+    "title": "Contraindications for Inversions",
+    "content": "Inversion poses involve positioning the head below the heart and may place additional pressure on the neck and shoulders. These poses are not suitable for everyone and should be avoided by individuals with certain conditions. Proper preparation and guidance are important for safety.",
+    "category": "Safety",
+    "level": "Special",
+    "contraindications": ["High blood pressure", "Neck injury", "Glaucoma", "Heart conditions", "Pregnancy"],
+    "source": "Self-written summary based on public yoga education resources"
+  },
+  {
+    "id": "doc_006",
+    "title": "Benefits of Balasana (Child’s Pose)",
+    "content": "Balasana is a gentle resting posture that allows the body to relax while stretching the hips, thighs, and lower back. It is often used as a pause during practice and encourages slow breathing and a sense of grounding.",
+    "category": "Asana",
+    "level": "Beginner",
+    "contraindications": ["Knee injury", "Late-stage pregnancy"],
+    "source": "Self-written summary based on public yoga education resources"
+  },
+  {
+    "id": "doc_007",
+    "title": "Vrikshasana (Tree Pose) Technique",
+    "content": "Tree Pose is a balancing posture that helps strengthen the legs and improve focus. Standing on one leg while maintaining steady breathing encourages stability, patience, and body awareness.",
+    "category": "Asana",
+    "level": "Beginner",
+    "contraindications": ["Severe balance issues", "Low blood pressure"],
+    "source": "Self-written summary based on public yoga education resources"
+  },
+  {
+    "id": "doc_008",
+    "title": "Nadi Shodhana (Alternate Nostril Breathing)",
+    "content": "Nadi Shodhana is a controlled breathing practice that involves alternating between nostrils. It is commonly practiced to support calmness and focus. Slow and steady breathing is emphasized.",
+    "category": "Pranayama",
+    "level": "All",
+    "contraindications": ["Severe nasal congestion"],
+    "source": "Self-written summary based on public yoga education resources"
+  },
+  {
+    "id": "doc_009",
+    "title": "Chaturanga Dandasana Safety",
+    "content": "Chaturanga requires strength and proper alignment to reduce strain. Keeping the elbows close to the body and engaging the core helps distribute effort evenly. Modifications are recommended for beginners.",
+    "category": "Safety",
+    "level": "Advanced",
+    "contraindications": ["Shoulder injury", "Wrist injury", "Pregnancy"],
+    "source": "Self-written summary based on public yoga education resources"
+  },
+  {
+    "id": "doc_010",
+    "title": "Benefits of Savasana (Corpse Pose)",
+    "content": "Savasana is a relaxation posture practiced at the end of a session. Remaining still with relaxed breathing allows the body to rest and integrate the effects of practice.",
+    "category": "Asana",
+    "level": "All",
+    "contraindications": ["Lower back discomfort (use support)"],
+    "source": "Self-written summary based on public yoga education resources"
+  },
+  {
+    "id": "doc_011",
+    "title": "Introduction to Vinyasa Flow",
+    "content": "Vinyasa is a dynamic style of yoga where poses are linked with breath in a flowing sequence. Transitions between poses are smooth and continuous, supporting coordination and endurance.",
+    "category": "Guidance",
+    "level": "Advanced",
+    "contraindications": ["Recent injury"],
+    "source": "Self-written summary based on public yoga education resources"
+  },
+  {
+    "id": "doc_012",
+    "title": "Adho Mukha Svanasana (Downward-Facing Dog)",
+    "content": "Downward-Facing Dog is a commonly practiced pose that stretches the back body and strengthens the arms and legs. Proper alignment includes spreading the fingers and lifting the hips.",
+    "category": "Asana",
+    "level": "All",
+    "contraindications": ["Wrist injury", "Late-stage pregnancy", "High blood pressure"],
+    "source": "Self-written summary based on public yoga education resources"
+  },
+  {
+    "id": "doc_013",
+    "title": "Yoga for Stress Management",
+    "content": "Yoga practices that combine gentle movement, breathing, and relaxation can support stress management. Consistent practice encourages mental calmness and mindful awareness.",
+    "category": "Benefits",
+    "level": "All",
+    "contraindications": ["None"],
+    "source": "Self-written summary based on public yoga education resources"
+  },
+  {
+    "id": "doc_014",
+    "title": "Bhujangasana (Cobra Pose) Overview",
+    "content": "Cobra Pose is a gentle backbend that opens the chest and strengthens the spine. It is commonly practiced with controlled movement and awareness to avoid strain.",
+    "category": "Asana",
+    "level": "Beginner",
+    "contraindications": ["Back injury", "Pregnancy"],
+    "source": "Self-written summary based on public yoga education resources"
+  },
+  {
+    "id": "doc_015",
+    "title": "Kapalabhati Pranayama Overview",
+    "content": "Kapalabhati is an energizing breathing practice involving active exhalations and passive inhalations. It is generally practiced with guidance and attention to comfort.",
+    "category": "Pranayama",
+    "level": "Advanced",
+    "contraindications": ["Pregnancy", "High blood pressure", "Hernia", "Heart conditions"],
+    "source": "Self-written summary based on public yoga education resources"
+  },
+  {
+    "id": "doc_016",
+    "title": "Modifying Poses for Beginners",
+    "content": "Beginners benefit from modifying poses using props and reduced ranges of motion. This approach prioritizes safety, alignment, and gradual progression.",
+    "category": "Guidance",
+    "level": "Beginner",
+    "contraindications": ["None"],
+    "source": "Self-written summary based on public yoga education resources"
+  },
+  {
+    "id": "doc_017",
+    "title": "Warrior II (Virabhadrasana II) Alignment",
+    "content": "Warrior II is a standing pose that builds strength and stability in the legs. Proper alignment supports balance and mindful engagement throughout the posture.",
+    "category": "Asana",
+    "level": "Beginner",
+    "contraindications": ["Neck issues", "High blood pressure"],
+    "source": "Self-written summary based on public yoga education resources"
+  },
+  {
+    "id": "doc_018",
+    "title": "Yoga and Pregnancy Safety",
+    "content": "Yoga during pregnancy requires modifications to ensure comfort and safety. Intense poses and unsupported inversions are generally avoided. Professional guidance is recommended.",
+    "category": "Safety",
+    "level": "Special",
+    "contraindications": ["Pregnancy"],
+    "source": "Self-written summary based on public yoga education resources"
+  },
+  {
+    "id": "doc_019",
+    "title": "Benefits of Twisting Poses",
+    "content": "Twisting poses encourage spinal mobility and awareness. These movements should be practiced gently with attention to breath and alignment.",
+    "category": "Benefits",
+    "level": "All",
+    "contraindications": ["Back injury", "Pregnancy"],
+    "source": "Self-written summary based on public yoga education resources"
+  },
+  {
+    "id": "doc_020",
+    "title": "Advanced Pose: Sirsasana (Headstand)",
+    "content": "Headstand is an advanced inversion requiring strength and balance. It should be practiced only with preparation and preferably under guidance to reduce risk.",
+    "category": "Asana",
+    "level": "Advanced",
+    "contraindications": ["Neck injury", "High blood pressure", "Heart conditions", "Pregnancy"],
+    "source": "Self-written summary based on public yoga education resources"
+  },
+  {
+    "id": "doc_021",
+    "title": "Restorative Yoga Explained",
+    "content": "Restorative yoga emphasizes relaxation through supported poses held for extended periods. The focus is on rest and release rather than physical exertion.",
+    "category": "Guidance",
+    "level": "All",
+    "contraindications": ["None"],
+    "source": "Self-written summary based on public yoga education resources"
+  },
+  {
+    "id": "doc_022",
+    "title": "Utkatasana (Chair Pose) Overview",
+    "content": "Chair Pose is a standing posture that engages the legs and core. It encourages strength and endurance while maintaining steady breathing.",
+    "category": "Asana",
+    "level": "Beginner",
+    "contraindications": ["Low blood pressure", "Knee injury"],
+    "source": "Self-written summary based on public yoga education resources"
+  },
+  {
+    "id": "doc_023",
+    "title": "Yoga for Flexibility and Mobility",
+    "content": "Yoga practices include both passive stretching and active movements. Together, these approaches support joint mobility and controlled range of motion.",
+    "category": "Benefits",
+    "level": "All",
+    "contraindications": ["None"],
+    "source": "Self-written summary based on public yoga education resources"
+  },
+  {
+    "id": "doc_024",
+    "title": "Sheetali Pranayama (Cooling Breath)",
+    "content": "Sheetali is a cooling breathing practice that involves inhaling through the mouth with the tongue positioned to guide airflow. It is often practiced to support comfort in warm conditions.",
+    "category": "Pranayama",
+    "level": "All",
+    "contraindications": ["Low blood pressure"],
+    "source": "Self-written summary based on public yoga education resources"
+  },
+  {
+    "id": "doc_025",
+    "title": "Safety in Backbends",
+    "content": "Backbends should be approached gradually with attention to spinal length and support. Engaging surrounding muscles helps reduce excessive compression in the lower back.",
+    "category": "Safety",
+    "level": "All",
+    "contraindications": ["Back injury", "Pregnancy"],
+    "source": "Self-written summary based on public yoga education resources"
+  },
+  {
+    "id": "doc_026",
+    "title": "Garudasana (Eagle Pose) Overview",
+    "content": "Eagle Pose is a balancing posture that challenges coordination while stretching the upper back and shoulders. It encourages concentration and steady breathing.",
+    "category": "Asana",
+    "level": "Advanced",
+    "contraindications": ["Knee injury", "Shoulder injury"],
+    "source": "Self-written summary based on public yoga education resources"
+  },
+  {
+    "id": "doc_027",
+    "title": "Yoga Nidra Overview",
+    "content": "Yoga Nidra is a guided relaxation practice performed while lying comfortably. It encourages deep rest and body awareness through structured verbal guidance.",
+    "category": "Guidance",
+    "level": "All",
+    "contraindications": ["None"],
+    "source": "Self-written summary based on public yoga education resources"
+  },
+  {
+    "id": "doc_028",
+    "title": "Benefits of Regular Yoga Practice",
+    "content": "Regular yoga practice encourages consistency and gradual progress. Over time, practitioners may experience improved flexibility, strength, and mindful awareness.",
+    "category": "Benefits",
+    "level": "All",
+    "contraindications": ["None"],
+    "source": "Self-written summary based on public yoga education resources"
+  },
+  {
+    "id": "doc_029",
+    "title": "Crow Pose (Bakasana) Preparation",
+    "content": "Crow Pose is an arm balance that requires coordination and preparation. Strengthening the wrists and core helps support safe exploration of the pose.",
+    "category": "Asana",
+    "level": "Advanced",
+    "contraindications": ["Wrist injury", "Pregnancy"],
+    "source": "Self-written summary based on public yoga education resources"
+  },
+  {
+    "id": "doc_030",
+    "title": "Listening to Your Body (Ahimsa)",
+    "content": "Ahimsa, or non-violence, encourages practitioners to respect physical and mental limits. Listening to bodily signals and modifying poses supports a safe and sustainable practice.",
+    "category": "Guidance",
+    "level": "All",
+    "contraindications": ["None"],
+    "source": "Self-written summary based on public yoga education resources"
+  }
+]
